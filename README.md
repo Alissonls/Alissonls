@@ -11,6 +11,7 @@ Trabalho no Sesc São Paulo desde setembro de 2017, com atendimento ao público 
 - Microsoft AZ-900 — Azure Fundamentals
 - Fortinet FCA / FCF
 - Cisco CCNA — redes e cibersegurança
+- Amazon Connect — Escola da Nuvem, 64h, concluído em nov/2026
 - Cursando Fundamentos de Segurança Cibernética no SENAI (dez/2026–jan/2027)
 - Inglês intermediário (B1)
 
