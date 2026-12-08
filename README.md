@@ -1,6 +1,6 @@
 # Olá, eu sou o Alisson Coqueiro!
 
-Estudante de Engenharia da Computação na UNIVESP (2022–2027) e formado em Análise e Desenvolvimento de Sistemas pelo Senac. Busco estágio em Suporte de TI em São Paulo.
+Estudante de Engenharia da Computação na UNIVESP (2022–2027), dedicado somente à UNIVESP. Busco estágio em Suporte de TI em São Paulo.
 
 Trabalho no Sesc São Paulo desde setembro de 2017, com atendimento ao público e rotinas administrativas, usando Microsoft Office/Excel e organizando documentos, dados e processos com Siga e Power Automate. Atuei como estagiário de TI na PROATI / SEDUC-SP (jun–nov/2026), com suporte direto ao usuário final, recuperação de servidor indisponível e reparo de computadores, notebooks e impressoras.
 
